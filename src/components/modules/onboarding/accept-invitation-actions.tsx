@@ -76,7 +76,12 @@ export function AcceptInvitationActions({
           </p>
         </div>
 
-        <Button variant="outline" size="lg" render={<Link href="/" />}>
+        <Button
+          variant="outline"
+          size="lg"
+          render={<Link href="/" />}
+          nativeButton={false}
+        >
           Back to home
         </Button>
       </div>

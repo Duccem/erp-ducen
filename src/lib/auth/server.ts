@@ -8,6 +8,8 @@ import {
   openAPI,
   organization,
 } from "better-auth/plugins";
+import { headers } from "next/headers";
+import { cache } from "react";
 import { database } from "../database";
 import * as schema from "../database/schema/auth";
 import { env } from "../env";
@@ -77,7 +79,15 @@ export const auth = betterAuth({
   ],
 });
 
+/**
+ * The current session, or `null` when nobody is signed in. Memoized per
+ * request, so several server components on the same page (a layout and the
+ * page it wraps, say) can each ask without repeating the lookup.
+ */
+export const getCurrentSession = cache(
+  async () => await auth.api.getSession({ headers: await headers() }),
+);
+
 export type BetterSession = typeof auth.$Infer.Session;
 export type BetterUser = typeof auth.$Infer.Session.user;
 export type BetterOrganization = typeof auth.$Infer.Organization;
-

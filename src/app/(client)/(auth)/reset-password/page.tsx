@@ -41,7 +41,11 @@ export default async function ResetPasswordPage({
             </span>
           </div>
 
-          <Button size="lg" render={<Link href="/forgot-password" />}>
+          <Button
+            size="lg"
+            render={<Link href="/forgot-password" />}
+            nativeButton={false}
+          >
             Request a new link
           </Button>
 

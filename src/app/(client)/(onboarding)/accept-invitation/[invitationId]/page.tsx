@@ -80,7 +80,12 @@ export default async function AcceptInvitationPage({
 
           <SwitchAccountButton redirectTo={loginHref} />
 
-          <Button variant="ghost" size="lg" render={<Link href="/" />}>
+          <Button
+            variant="ghost"
+            size="lg"
+            render={<Link href="/" />}
+            nativeButton={false}
+          >
             Back to home
           </Button>
         </div>
@@ -109,7 +114,7 @@ export default async function AcceptInvitationPage({
             </span>
           </div>
 
-          <Button size="lg" render={<Link href="/" />}>
+          <Button size="lg" render={<Link href="/" />} nativeButton={false}>
             Back to home
           </Button>
         </div>

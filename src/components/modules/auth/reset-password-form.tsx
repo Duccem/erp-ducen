@@ -73,7 +73,7 @@ export function ResetPasswordForm({ token }: { token: string }) {
           </p>
         </div>
 
-        <Button size="lg" render={<Link href="/login" />}>
+        <Button size="lg" render={<Link href="/login" />} nativeButton={false}>
           Continue to log in
         </Button>
       </div>
