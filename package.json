@@ -13,6 +13,10 @@
   "dependencies": {
     "@base-ui/react": "^1.7.0",
     "@neondatabase/serverless": "^1.1.0",
+    "@orpc/client": "^1.15.0",
+    "@orpc/openapi": "^1.15.0",
+    "@orpc/server": "^1.15.0",
+    "@orpc/zod": "^1.15.0",
     "@t3-oss/env-nextjs": "^0.13.11",
     "@uploadthing/react": "^7.3.3",
     "better-auth": "^1.6.27",
